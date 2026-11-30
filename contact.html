@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ติดต่อ | Portfolio นภัสสร ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="contact" class="bg-blush text-ink font-body">
+<main class="max-w-6xl mx-auto px-4 pt-12 grid md:grid-cols-2 gap-10">
+  <section>
+    <h1 class="font-head font-bold text-3xl text-berry">ติดต่อฉัน</h1>
+    <ul class="mt-6 space-y-3 text-lg">
+      <li>📧 nattasorn.sample@email.com</li>
+      <li>📞 08x-xxx-xxxx</li>
+      <li>💬 Line: @nattasorn</li>
+      <li>📷 Instagram: @nattasorn.portfolio</li>
+    </ul>
+    <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qr-line.png (ตัวอย่างนี้สร้างจาก api.qrserver.com) -->
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~nattasorn" alt="QR Code Line" class="mt-6 w-44 aspect-square object-cover bg-white p-3 rounded-2xl shadow">
+  </section>
+  <section class="bg-white rounded-3xl shadow p-6 md:p-8">
+    <h2 class="font-head font-bold text-xl text-berry mb-4">ส่งข้อความถึงฉัน</h2>
+    <form id="f" class="space-y-4">
+      <label class="block">ชื่อ<input required class="mt-1 w-full border border-petal rounded-xl px-4 py-2 focus:outline-rose"></label>
+      <label class="block">อีเมล<input type="email" required class="mt-1 w-full border border-petal rounded-xl px-4 py-2 focus:outline-rose"></label>
+      <label class="block">ข้อความ<textarea required rows="5" class="mt-1 w-full border border-petal rounded-xl px-4 py-2 focus:outline-rose"></textarea></label>
+      <button class="bg-berry text-white px-6 py-3 rounded-full hover:bg-ink">ส่งข้อความ</button>
+      <p id="ok" class="hidden text-berry">ส่งข้อความแล้ว ขอบคุณที่ติดต่อมา (ตัวอย่างนี้ยังไม่ได้เชื่อมระบบอีเมลจริง)</p>
+    </form>
+  </section>
+</main>
+<script src="layout.js"></script>
+<script>f.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');f.reset()}</script>
+</body></html>

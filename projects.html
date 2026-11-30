@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ผลงาน | Portfolio นภัสสร ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="projects" class="bg-blush text-ink font-body">
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="font-head font-bold text-3xl text-berry">ผลงานและโครงงาน</h1>
+  <div id="filters" class="flex flex-wrap gap-2 mt-6 text-sm">
+    <button data-f="all" class="f px-4 py-2 rounded-full bg-berry text-white">ทั้งหมด</button>
+    <button data-f="academic" class="f px-4 py-2 rounded-full bg-white text-berry">วิชาการ</button>
+    <button data-f="creative" class="f px-4 py-2 rounded-full bg-white text-berry">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+    <article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="academic" data-title="เครื่องกรองน้ำจากกากกาแฟ" data-desc="โครงงานวิทยาศาสตร์ที่ใช้ถ่านกัมมันต์จากกากกาแฟกรองโลหะหนักในน้ำ ทดลองซ้ำ 30 ครั้ง ได้ประสิทธิภาพกรองเฉลี่ย 82% และได้เหรียญทองการประกวดระดับภาค">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน "เครื่องกรองน้ำจากกากกาแฟ": images/project1.jpg (Modal จะใช้รูปนี้ตามอัตโนมัติ) -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80" alt="เครื่องกรองน้ำจากกากกาแฟ" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col grow"><h3 class="font-bold text-berry">เครื่องกรองน้ำจากกากกาแฟ</h3><p class="text-sm mt-1 grow">โครงงานวิทยาศาสตร์ที…</p>
+      <button class="open mt-4 self-start bg-petal text-berry px-4 py-2 rounded-full text-sm hover:bg-rose hover:text-white">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="academic" data-title="แอปจัดการขยะในโรงเรียน" data-desc="แอปบันทึกและจำแนกประเภทขยะ พัฒนาด้วย Python และ Flutter ใช้งานจริงกับ 12 ห้องเรียน ลดขยะรวมลง 25% ในหนึ่งภาคเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน "แอปจัดการขยะในโรงเรียน": images/project2.jpg (Modal จะใช้รูปนี้ตามอัตโนมัติ) -->
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="แอปจัดการขยะในโรงเรียน" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col grow"><h3 class="font-bold text-berry">แอปจัดการขยะในโรงเรียน</h3><p class="text-sm mt-1 grow">แอปบันทึกและจำแนกประ…</p>
+      <button class="open mt-4 self-start bg-petal text-berry px-4 py-2 rounded-full text-sm hover:bg-rose hover:text-white">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="creative" data-title="โปสเตอร์รณรงค์ลดโลกร้อน" data-desc="ชุดงานออกแบบกราฟิก 5 ชิ้นสำหรับกิจกรรมวันสิ่งแวดล้อมโลก ใช้ Figma และเผยแพร่ผ่านโซเชียลของโรงเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน "โปสเตอร์รณรงค์ลดโลกร้อน": images/project3.jpg (Modal จะใช้รูปนี้ตามอัตโนมัติ) -->
+      <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80" alt="โปสเตอร์รณรงค์ลดโลกร้อน" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col grow"><h3 class="font-bold text-berry">โปสเตอร์รณรงค์ลดโลกร้อน</h3><p class="text-sm mt-1 grow">ชุดงานออกแบบกราฟิก 5 ช…</p>
+      <button class="open mt-4 self-start bg-petal text-berry px-4 py-2 rounded-full text-sm hover:bg-rose hover:text-white">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="creative" data-title="โครงการจิตอาสาห้องสมุดชุมชน" data-desc="ร่วมกับเพื่อน 15 คนซ่อมหนังสือและจัดหมวดหมู่ให้ห้องสมุดชุมชน พร้อมสร้างกิจกรรมอ่านนิทานสำหรับเด็ก">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน "โครงการจิตอาสาห้องสมุดชุมชน": images/project4.jpg (Modal จะใช้รูปนี้ตามอัตโนมัติ) -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=80" alt="โครงการจิตอาสาห้องสมุดชุมชน" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col grow"><h3 class="font-bold text-berry">โครงการจิตอาสาห้องสมุดชุมชน</h3><p class="text-sm mt-1 grow">ร่วมกับเพื่อน 15 คนซ่อ�…</p>
+      <button class="open mt-4 self-start bg-petal text-berry px-4 py-2 rounded-full text-sm hover:bg-rose hover:text-white">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="academic" data-title="บทความวิจัยการจัดการเวลาเรียน" data-desc="สำรวจนักเรียน 120 คนถึงพฤติกรรมการจัดตารางอ่านหนังสือ วิเคราะห์ด้วยสถิติเชิงพรรณนา และนำเสนอในงานประชุมวิชาการนักเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน "บทความวิจัยการจัดการเวลาเรียน": images/project5.jpg (Modal จะใช้รูปนี้ตามอัตโนมัติ) -->
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80" alt="บทความวิจัยการจัดการเวลาเรียน" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col grow"><h3 class="font-bold text-berry">บทความวิจัยการจัดการเวลาเรียน</h3><p class="text-sm mt-1 grow">สำรวจนักเรียน 120 คนถึง�…</p>
+      <button class="open mt-4 self-start bg-petal text-berry px-4 py-2 rounded-full text-sm hover:bg-rose hover:text-white">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="creative" data-title="วิดีโอสารคดีสั้นเรื่องชุมชนเก่า" data-desc="ถ่ายทำและตัดต่อสารคดี 7 นาทีเกี่ยวกับตลาดริมน้ำเก่า ได้รับรางวัลชมเชยการประกวดภาพยนตร์สั้นเยาวชน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน "วิดีโอสารคดีสั้นเรื่องชุมชนเก่า": images/project6.jpg (Modal จะใช้รูปนี้ตามอัตโนมัติ) -->
+      <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=900&q=80" alt="วิดีโอสารคดีสั้นเรื่องชุมชนเก่า" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col grow"><h3 class="font-bold text-berry">วิดีโอสารคดีสั้นเรื่องชุมชนเก่า</h3><p class="text-sm mt-1 grow">ถ่ายทำและตัดต่อสารคด…</p>
+      <button class="open mt-4 self-start bg-petal text-berry px-4 py-2 rounded-full text-sm hover:bg-rose hover:text-white">ดูรายละเอียด</button></div>
+    </article>
+  </div>
+</main>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-ink/70 items-center justify-center p-4" role="dialog" aria-modal="true">
+  <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+    <!-- รูปใน Modal ใช้รูปเดียวกับการ์ด (src ถูกคัดลอกจากการ์ดอัตโนมัติ) ไม่ต้องแก้ตรงนี้ -->
+    <img id="mImg" src="" alt="" class="aspect-video w-full object-cover">
+    <div class="p-6"><h2 id="mTitle" class="font-head font-bold text-2xl text-berry"></h2><p id="mDesc" class="mt-3 leading-relaxed"></p>
+    <button id="mClose" class="mt-6 bg-berry text-white px-6 py-2 rounded-full">ปิด</button></div>
+  </div>
+</div>
+<script src="layout.js"></script>
+<script>
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.f').forEach(x=>x.className='f px-4 py-2 rounded-full bg-white text-berry');
+  b.className='f px-4 py-2 rounded-full bg-berry text-white';
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f));
+});
+const modal=document.getElementById('modal');
+const close=()=>{modal.classList.add('hidden');modal.classList.remove('flex')};
+document.querySelectorAll('.open').forEach(b=>b.onclick=()=>{
+  const c=b.closest('.card');
+  mImg.src=c.querySelector('img').src;mImg.alt=c.dataset.title;mTitle.textContent=c.dataset.title;mDesc.textContent=c.dataset.desc;
+  modal.classList.remove('hidden');modal.classList.add('flex');
+});
+mClose.onclick=close;modal.onclick=e=>{if(e.target===modal)close()};
+document.onkeydown=e=>{if(e.key==='Escape')close()};
+</script>
+</body></html>
